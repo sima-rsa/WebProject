@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Service - Lavish Laundry</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">Lavish Laundry</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="booking.html" class="active">Book Now</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Book Your Service</h1>
+            <p>Schedule your pickup and delivery at your convenience</p>
+        </div>
+    </section>
+
+    <section class="booking-section">
+        <div class="container">
+            <div class="booking-content">
+                <div class="booking-info">
+                    <h3>Why Choose Our Booking System?</h3>
+                    <div class="booking-feature">
+                        <i class="fas fa-calendar-check"></i>
+                        <div>
+                            <h4>Flexible Scheduling</h4>
+                            <p>Choose pickup and delivery times that work for your schedule</p>
+                        </div>
+                    </div>
+                    <div class="booking-feature">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div>
+                            <h4>SMS Updates</h4>
+                            <p>Receive notifications about your order status and delivery</p>
+                        </div>
+                    </div>
+                    <div class="booking-feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <div>
+                            <h4>Secure Service</h4>
+                            <p>Your garments are insured and handled with utmost care</p>
+                        </div>
+                    </div>
+                    <div class="booking-image">
+                        <img src="images/booking customer.jpg" alt="Customer Booking Service">
+                    </div>
+                </div>
+                
+                <form class="booking-form" id="bookingForm">
+                    <h3>Schedule Your Service</h3>
+                    
+                    <div class="form-section">
+                        <h4>Personal Information</h4>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="063 815 2358" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h4>Service Details</h4>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="serviceType">Service Type</label>
+                                <select id="serviceType" name="serviceType" required>
+                                    <option value="">Select Service</option>
+                                    <option value="essential">Essential Package - R120</option>
+                                    <option value="premium">Premium Package - R200</option>
+                                    <option value="luxury">Luxury Package - R320</option>
+                                    <option value="wash-fold">Wash & Fold Only</option>
+                                    <option value="dry-clean">Dry Cleaning</option>
+                                    <option value="ironing">Ironing & Pressing</option>
+                                    <option value="express">Express Service</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="estimatedLoad">Estimated Load Size</label>
+                                <select id="estimatedLoad" name="estimatedLoad" required>
+                                    <option value="">Select Load Size</option>
+                                    <option value="small">Small (up to 10kg)</option>
+                                    <option value="medium">Medium (10-20kg)</option>
+                                    <option value="large">Large (20-30kg)</option>
+                                    <option value="extra-large">Extra Large (30kg+)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" id="expressService" name="expressService">
+                                Add Express Service (+50% surcharge)
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" id="ecoFriendly" name="ecoFriendly">
+                                Use Eco-Friendly Products (No extra charge)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h4>Pickup Details</h4>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="pickupDate">Pickup Date</label>
+                                <input type="date" id="pickupDate" name="pickupDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="pickupTime">Pickup Time</label>
+                                <select id="pickupTime" name="pickupTime" required>
+                                    <option value="">Select Time</option>
+                                    <option value="8-10">8:00 AM - 10:00 AM</option>
+                                    <option value="10-12">10:00 AM - 12:00 PM</option>
+                                    <option value="12-14">12:00 PM - 2:00 PM</option>
+                                    <option value="14-16">2:00 PM - 4:00 PM</option>
+                                    <option value="16-18">4:00 PM - 6:00 PM</option>
+                                    <option value="18-20">6:00 PM - 8:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="pickupAddress">Pickup Address</label>
+                            <textarea id="pickupAddress" name="pickupAddress" rows="3" placeholder="Enter your complete address including suburb and postal code" required></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h4>Delivery Details</h4>
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" id="sameAddress" name="sameAddress" checked onchange="toggleDeliveryAddress()">
+                                Deliver to same address as pickup
+                            </label>
+                        </div>
+                        <div id="deliveryAddressSection" style="display: none;">
+                            <div class="form-group">
+                                <label for="deliveryAddress">Delivery Address</label>
+                                <textarea id="deliveryAddress" name="deliveryAddress" rows="3" placeholder="Enter delivery address if different from pickup"></textarea>
+                            </div>
+                        </div>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="deliveryDate">Preferred Delivery Date</label>
+                                <input type="date" id="deliveryDate" name="deliveryDate">
+                            </div>
+                            <div class="form-group">
+                                <label for="deliveryTime">Preferred Delivery Time</label>
+                                <select id="deliveryTime" name="deliveryTime">
+                                    <option value="">Select Time</option>
+                                    <option value="8-10">8:00 AM - 10:00 AM</option>
+                                    <option value="10-12">10:00 AM - 12:00 PM</option>
+                                    <option value="12-14">12:00 PM - 2:00 PM</option>
+                                    <option value="14-16">2:00 PM - 4:00 PM</option>
+                                    <option value="16-18">4:00 PM - 6:00 PM</option>
+                                    <option value="18-20">6:00 PM - 8:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h4>Special Instructions</h4>
+                        <div class="form-group">
+                            <label for="specialInstructions">Special Care Instructions (Optional)</label>
+                            <textarea id="specialInstructions" name="specialInstructions" rows="4" placeholder="Please specify any special care instructions, stain locations, or other important notes about your garments"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h4>Payment Method</h4>
+                        <div class="payment-options">
+                            <label class="payment-option">
+                                <input type="radio" name="paymentMethod" value="cash" required>
+                                <span class="payment-label">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                    Cash on Delivery
+                                </span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="paymentMethod" value="card" required>
+                                <span class="payment-label">
+                                    <i class="fas fa-credit-card"></i>
+                                    Card Payment
+                                </span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="paymentMethod" value="eft" required>
+                                <span class="payment-label">
+                                    <i class="fas fa-university"></i>
+                                    EFT Transfer
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <div class="terms-agreement">
+                            <label>
+                                <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                                I agree to the <a href="#" target="_blank">Terms of Service</a> and <a href="#" target="_blank">Privacy Policy</a>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="cta-button submit-btn">
+                        <i class="fas fa-calendar-check"></i>
+                        Schedule My Service
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="service-areas">
+        <div class="container">
+            <div class="section-title">
+                <h2>Service Areas in East London</h2>
+                <p>We proudly serve the following areas</p>
+            </div>
+            <div class="areas-grid">
+                <div class="area-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Guigney</h4>
+                    <p>Our home base - same day service available</p>
+                </div>
+                <div class="area-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Vincent</h4>
+                    <p>Next day pickup and delivery</p>
+                </div>
+                <div class="area-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Beacon Bay</h4>
+                    <p>Scheduled pickup and delivery service</p>
+                </div>
+                <div class="area-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Nahoon</h4>
+                    <p>Weekly scheduled service available</p>
+                </div>
+                <div class="area-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Southernwood</h4>
+                    <p>Regular pickup and delivery routes</p>
+                </div>
+                <div class="area-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Cambridge</h4>
+                    <p>Bi-weekly service schedule</p>
+                </div>
+            </div>
+            <p class="service-note">Don't see your area? <a href="contact.html">Contact us</a> to check if we can arrange service for your location.</p>
+        </div>
+    </section>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Booking Confirmed!</h2>
+            <p id="modalMessage">Your service has been scheduled successfully. We'll contact you within 2 hours to confirm all details.</p>
+            <div class="modal-details" id="bookingDetails"></div>
+            <button class="cta-button" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lavish Laundry</h3>
+                    <p>Premium laundry services that bring luxury, efficiency, and convenience to East London.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>67 Fleet Street, Guigney<br>East London, South Africa</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>063 815 2358</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>info@lavishlaundry.co.za</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Business Hours</h3>
+                    <div class="hours">
+                        <p><strong>Monday - Friday:</strong> 7:00 AM - 8:00 PM</p>
+                        <p><strong>Saturday:</strong> 8:00 AM - 6:00 PM</p>
+                        <p><strong>Sunday:</strong> 9:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <p class="copyright">&copy; 2024 Lavish Laundry. All rights reserved. | Privacy Policy | Terms of Service</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

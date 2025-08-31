@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Lavish Laundry</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">Lavish Laundry</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="booking.html">Book Now</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Premium Services</h1>
+            <p>Comprehensive laundry solutions designed for the discerning customer</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-detailed">
+        <div class="container">
+            <div class="services-grid-detailed">
+                <div class="service-detail-card">
+                    <div class="service-image-large">
+                        <!-- Image Placeholder: Wash and fold process -->
+                        <img src="images/wash and fold.jpg" alt="Wash and Fold Service">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                        <h3>Wash & Fold Service</h3>
+                        <p>Our signature wash and fold service uses premium detergents and fabric softeners to ensure your everyday garments are cleaned to perfection. Each item is carefully sorted, washed at the optimal temperature, and folded with precision.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Premium detergent and fabric softener</li>
+                            <li><i class="fas fa-check"></i> Temperature-controlled washing</li>
+                            <li><i class="fas fa-check"></i> Professional folding techniques</li>
+                            <li><i class="fas fa-check"></i> 24-48 hour turnaround</li>
+                        </ul>
+                        <div class="service-price">Starting from R120 per load</div>
+                        <a href="booking.html" class="cta-button">Book This Service</a>
+                    </div>
+                </div>
+
+                <div class="service-detail-card">
+                    <div class="service-image-large">
+                        <!-- Image Placeholder: Dry cleaning equipment -->
+                        <img src="images/dry cleaneeeer.jpg" alt="Dry Cleaning Service">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-wind"></i>
+                        </div>
+                        <h3>Dry Cleaning</h3>
+                        <p>Expert dry cleaning for your most delicate and valuable garments. Our state-of-the-art equipment and eco-friendly solvents ensure your suits, dresses, and specialty items receive the care they deserve.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Eco-friendly cleaning solvents</li>
+                            <li><i class="fas fa-check"></i> Specialized stain treatment</li>
+                            <li><i class="fas fa-check"></i> Professional pressing included</li>
+                            <li><i class="fas fa-check"></i> Protective garment bags</li>
+                        </ul>
+                        <div class="service-price">Starting from R85 per item</div>
+                        <a href="booking.html" class="cta-button">Book This Service</a>
+                    </div>
+                </div>
+
+                <div class="service-detail-card">
+                    <div class="service-image-large">
+                        <!-- Image Placeholder: Professional ironing station -->
+                        <img src="images/ironong.jpg" alt="Ironing and Pressing Service">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h3>Ironing & Pressing</h3>
+                        <p>Achieve that crisp, professional look with our expert ironing and pressing services. Our skilled team uses commercial-grade equipment to ensure every crease is perfect and every garment looks its best.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Commercial-grade equipment</li>
+                            <li><i class="fas fa-check"></i> Hand-finished details</li>
+                            <li><i class="fas fa-check"></i> Steam pressing for delicates</li>
+                            <li><i class="fas fa-check"></i> Wrinkle-free guarantee</li>
+                        </ul>
+                        <div class="service-price">Starting from R25 per item</div>
+                        <a href="booking.html" class="cta-button">Book This Service</a>
+                    </div>
+                </div>
+
+                <div class="service-detail-card">
+                    <div class="service-image-large">
+                        <!-- Image Placeholder: Delivery van with Lavish Laundry branding -->
+                        <img src="images/delivery.jpg" alt="Pickup and Delivery Service">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3>Pickup & Delivery</h3>
+                        <p>Convenience at your doorstep! Our reliable pickup and delivery service covers all areas of East London. Schedule your pickup online and have your freshly cleaned garments delivered back to you.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Free pickup and delivery</li>
+                            <li><i class="fas fa-check"></i> Flexible scheduling</li>
+                            <li><i class="fas fa-check"></i> SMS notifications</li>
+                            <li><i class="fas fa-check"></i> Secure garment handling</li>
+                        </ul>
+                        <div class="service-price">Free with minimum R200 order</div>
+                        <a href="booking.html" class="cta-button">Schedule Pickup</a>
+                    </div>
+                </div>
+
+                <div class="service-detail-card">
+                    <div class="service-image-large">
+                        <!-- Image Placeholder: Express service counter -->
+                        <img src="images/express.jpg" alt="Express Service">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Express Service</h3>
+                        <p>Need it fast? Our express service ensures your garments are cleaned and ready within 24 hours. Perfect for last-minute events, business trips, or urgent cleaning needs.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> 24-hour turnaround</li>
+                            <li><i class="fas fa-check"></i> Priority processing</li>
+                            <li><i class="fas fa-check"></i> Same-day pickup available</li>
+                            <li><i class="fas fa-check"></i> Rush handling guarantee</li>
+                        </ul>
+                        <div class="service-price">50% surcharge on regular prices</div>
+                        <a href="booking.html" class="cta-button">Book Express</a>
+                    </div>
+                </div>
+
+                <div class="service-detail-card">
+                    <div class="service-image-large">
+                        <!-- Image Placeholder: Eco-friendly cleaning products -->
+                        <img src="images/product.jpg" alt="Eco-Friendly Service">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Eco-Friendly Cleaning</h3>
+                        <p>Care for your clothes and the environment with our eco-friendly cleaning options. We use biodegradable detergents and energy-efficient processes to minimize our environmental impact.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Biodegradable detergents</li>
+                            <li><i class="fas fa-check"></i> Energy-efficient machines</li>
+                            <li><i class="fas fa-check"></i> Minimal water usage</li>
+                            <li><i class="fas fa-check"></i> Recyclable packaging</li>
+                        </ul>
+                        <div class="service-price">Same as regular pricing</div>
+                        <a href="booking.html" class="cta-button">Choose Eco-Friendly</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialty Services -->
+    <section class="specialty-services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Specialty Services</h2>
+                <p>Expert care for your most precious garments</p>
+            </div>
+            <div class="specialty-grid">
+                <div class="specialty-card">
+                    <div class="specialty-image">
+                        <!-- Image Placeholder: Wedding dress cleaning -->
+                        <img src="images/wedding.jpg" alt="Wedding Dress Cleaning">
+                    </div>
+                    <h4>Wedding Dress Preservation</h4>
+                    <p>Professional cleaning and preservation of your special day memories.</p>
+                </div>
+                <div class="specialty-card">
+                    <div class="specialty-image">
+                        <!-- Image Placeholder: Leather cleaning -->
+                        <img src="images/leather cleaning.jpg" alt="Leather Cleaning">
+                    </div>
+                    <h4>Leather & Suede Care</h4>
+                    <p>Specialized cleaning and conditioning for leather and suede items.</p>
+                </div>
+                <div class="specialty-card">
+                    <div class="specialty-image">
+                        <!-- Image Placeholder: Curtain cleaning -->
+                        <img src="images/curtain.jpg" alt="Curtain Cleaning">
+                    </div>
+                    <h4>Curtain & Drape Cleaning</h4>
+                    <p>Professional cleaning for your home's window treatments.</p>
+                </div>
+                <div class="specialty-card">
+                    <div class="specialty-image">
+                        <!-- Image Placeholder: Comforter cleaning -->
+                        <img src="images/comforter.jpg" alt="Comforter Cleaning">
+                    </div>
+                    <h4>Comforter & Bedding</h4>
+                    <p>Deep cleaning for your bulky bedding items and comforters.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lavish Laundry</h3>
+                    <p>Premium laundry services that bring luxury, efficiency, and convenience to East London.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>67 Fleet Street, Guigney<br>East London, South Africa</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>063 815 2358</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>info@lavishlaundry.co.za</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Business Hours</h3>
+                    <div class="hours">
+                        <p><strong>Monday - Friday:</strong> 7:00 AM - 8:00 PM</p>
+                        <p><strong>Saturday:</strong> 8:00 AM - 6:00 PM</p>
+                        <p><strong>Sunday:</strong> 9:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <p class="copyright">&copy; 2024 Lavish Laundry. All rights reserved. | Privacy Policy | Terms of Service</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
